@@ -1,5 +1,7 @@
 # HASH — Hebrew Archive of Scanned Handwriting
 
+**🌐 Website: [heocr.org](https://heocr.org)**
+
 [![CI](https://github.com/HeOCR/hash/actions/workflows/ci.yml/badge.svg)](https://github.com/HeOCR/hash/actions/workflows/ci.yml)
 [![Metadata license: CC0](https://img.shields.io/badge/metadata%20license-CC0%201.0-blue)](LICENSE)
 [![Scans indexed](https://img.shields.io/badge/scans%20indexed-198-0f766e)](data/index/entries.jsonl)
